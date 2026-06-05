@@ -1,0 +1,37 @@
+*.zip
+/.tmp/
+/archives/
+
+# Python / local environments
+/.venv/
+/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# IDE and editor state
+/.idea/
+/.vscode/
+
+# Generated / temporary files
+/tmpviews/
+/backups/
+~$*
+*.tmp
+*.log
+
+# Large vendor/tutorial media that should not go into GitHub
+/001-PWM舵机（PM系列）/
+*.mp4
+*.avi
+/docs/PC上位机操作指导/
+/docs/程序固件以及下载教程/
+
+# Keil generated output; keep source/project files under stc15_robot_arm_controller
+/stc15_robot_arm_controller/Listings/
+/stc15_robot_arm_controller/build_from_wsl.log
+/stc15_robot_arm_controller/Objects/STC15_RobotArm_Controller
+/stc15_robot_arm_controller/Objects/*.htm
+/stc15_robot_arm_controller/Objects/*.obj
+/stc15_robot_arm_controller/Objects/*.lst
+/stc15_robot_arm_controller/Objects/*.m51
+/stc15_robot_arm_controller/Objects/*.lnp

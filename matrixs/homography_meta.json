@@ -1,0 +1,50 @@
+{
+  "camera_index": 0,
+  "image_width": 640,
+  "image_height": 480,
+  "point_order": "左上 -> 右上 -> 右下 -> 左下",
+  "image_points": [
+    [
+      43.0,
+      256.0
+    ],
+    [
+      336.0,
+      302.0
+    ],
+    [
+      317.0,
+      448.0
+    ],
+    [
+      20.0,
+      407.0
+    ]
+  ],
+  "robot_points": [
+    [
+      300.0,
+      -50.0
+    ],
+    [
+      300.0,
+      50.0
+    ],
+    [
+      350.0,
+      50.0
+    ],
+    [
+      350.0,
+      -50.0
+    ]
+  ],
+  "reprojection_errors_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mean_reprojection_error_mm": 0.0,
+  "max_reprojection_error_mm": 0.0
+}
